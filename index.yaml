@@ -255,6 +255,29 @@ entries:
   elasticsearch-exporter:
   - apiVersion: v2
     appVersion: 6.8.0
+    created: "2026-12-03T11:38:08.299931755Z"
+    description: A Helm chart for the ElasticSearch prometheus integration
+    digest: 41aedbdf94711303f97fcebe45aad82ffd52d839af2a3387c7909c57d581d5ef
+    maintainers:
+    - email: david.detorres@sysdig.com
+      name: daviddetorres
+    - email: david.lorite@sysdig.com
+      name: dlorite
+    - email: carlos.adiego@sysdig.com
+      name: carlosadiegosysdig
+    - email: jesus.samitier@sysdig.com
+      name: jesussamitier
+    - email: jaime.yerahidalgo@sysdig.com
+      name: jaimeyera
+    - email: manuel.hernandezvalero@sysdig.com
+      name: manuelhernandez
+    name: elasticsearch-exporter
+    type: application
+    urls:
+    - https://github.com/sysdiglabs/integrations-charts/releases/download/elasticsearch-exporter-0.2.40/elasticsearch-exporter-0.2.40.tgz
+    version: 0.2.40
+  - apiVersion: v2
+    appVersion: 6.8.0
     created: "2026-10-28T14:54:34.112428056Z"
     description: A Helm chart for the ElasticSearch prometheus integration
     digest: 04b03c5af10432cedbae4016c9828df4b1358388e8a3a325a11dac37a1000626
@@ -1250,6 +1273,29 @@ entries:
     - https://github.com/sysdiglabs/integrations-charts/releases/download/elasticsearch-exporter-0.1.2/elasticsearch-exporter-0.1.2.tgz
     version: 0.1.2
   jmx-exporter:
+  - apiVersion: v2
+    appVersion: 1.0.1
+    created: "2026-12-03T11:38:08.55628138Z"
+    description: A Helm chart for the JMX Prometheus integration
+    digest: bd76227841e18e21699740cb06776313ffc8749515f37e099fac4d3f675ab1b6
+    maintainers:
+    - email: david.detorres@sysdig.com
+      name: daviddetorres
+    - email: david.lorite@sysdig.com
+      name: dlorite
+    - email: carlos.adiego@sysdig.com
+      name: carlosadiegosysdig
+    - email: jesus.samitier@sysdig.com
+      name: jesussamitier
+    - email: jaime.yerahidalgo@sysdig.com
+      name: jaimeyera
+    - email: manuel.hernandezvalero@sysdig.com
+      name: manuelhernandez
+    name: jmx-exporter
+    type: application
+    urls:
+    - https://github.com/sysdiglabs/integrations-charts/releases/download/jmx-exporter-0.0.36/jmx-exporter-0.0.36.tgz
+    version: 0.0.36
   - apiVersion: v2
     appVersion: 1.0.1
     created: "2026-10-28T14:54:34.297555929Z"
@@ -3794,6 +3840,29 @@ entries:
   postgresql-exporter:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-03T11:38:08.927762305Z"
+    description: A Helm chart for the postgreSQL prometheus integration
+    digest: 365ff75868eee430881318ad79121ce9879fcfb6a9b0c6c9590b7320002b7681
+    maintainers:
+    - email: david.detorres@sysdig.com
+      name: daviddetorres
+    - email: david.lorite@sysdig.com
+      name: dlorite
+    - email: carlos.adiego@sysdig.com
+      name: carlosadiegosysdig
+    - email: jesus.samitier@sysdig.com
+      name: jesussamitier
+    - email: jaime.yerahidalgo@sysdig.com
+      name: jaimeyera
+    - email: manuel.hernandezvalero@sysdig.com
+      name: manuelhernandez
+    name: postgresql-exporter
+    type: application
+    urls:
+    - https://github.com/sysdiglabs/integrations-charts/releases/download/postgresql-exporter-0.1.44/postgresql-exporter-0.1.44.tgz
+    version: 0.1.44
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-10-28T14:54:34.465991403Z"
     description: A Helm chart for the postgreSQL prometheus integration
     digest: 7772767a82d0bb932d3248c85e7e5bb1a3d85bea42b3799aa1ba67d1a1857a82
@@ -4676,6 +4745,29 @@ entries:
   redis-exporter:
   - apiVersion: v2
     appVersion: "2"
+    created: "2026-12-03T11:38:09.222213377Z"
+    description: A Helm chart for the Redis prometheus integration
+    digest: 3541013271353eaf1f20b64f69ff535a8e53e5dcbb4cf1d56695f7491eab872b
+    maintainers:
+    - email: david.detorres@sysdig.com
+      name: daviddetorres
+    - email: david.lorite@sysdig.com
+      name: dlorite
+    - email: carlos.adiego@sysdig.com
+      name: carlosadiegosysdig
+    - email: jesus.samitier@sysdig.com
+      name: jesussamitier
+    - email: jaime.yerahidalgo@sysdig.com
+      name: jaimeyera
+    - email: manuel.hernandezvalero@sysdig.com
+      name: manuelhernandez
+    name: redis-exporter
+    type: application
+    urls:
+    - https://github.com/sysdiglabs/integrations-charts/releases/download/redis-exporter-0.1.35/redis-exporter-0.1.35.tgz
+    version: 0.1.35
+  - apiVersion: v2
+    appVersion: "2"
     created: "2026-10-28T14:54:34.635037222Z"
     description: A Helm chart for the Redis prometheus integration
     digest: 05064724f5967ef6c9b93d2629fd0c94b83911a773c3c01c50fb9a58f4c10b23
@@ -5391,4 +5483,4 @@ entries:
     urls:
     - https://github.com/sysdiglabs/integrations-charts/releases/download/redis-exporter-0.1.0/redis-exporter-0.1.0.tgz
     version: 0.1.0
-generated: "2026-10-28T14:54:34.636312994Z"
+generated: "2026-12-03T11:38:09.22330709Z"
